@@ -1,0 +1,12 @@
+{
+	"autoload":
+	{
+		"psr-4": 
+		{
+			"PHPServer\\": "src/"	
+		}
+	},
+	"require-dev": {
+		"laravel/pint": "^1.26"
+	}
+}
